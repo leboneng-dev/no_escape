@@ -1,0 +1,3 @@
+enum Course {
+  calculus1,
+}
